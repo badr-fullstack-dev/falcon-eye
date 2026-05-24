@@ -1,0 +1,21 @@
+# Artefacts de compilation
+obj/
+falcon_eye
+falcon_eye.exe
+fe_asan
+*.o
+*.exe
+
+# Sortie generee a l'execution (option 10)
+city.dot
+city.png
+
+# Archive de rendu
+*.tar.gz
+
+# Fichiers de travail internes (a ne pas publier)
+CLAUDE.md
+tasks/
+
+# Dossier imbrique non lie au projet
+Projet C/

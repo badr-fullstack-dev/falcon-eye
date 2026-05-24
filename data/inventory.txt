@@ -1,0 +1,14 @@
+# Falcon Eye - inventaire de l'equipement tactique
+# Format :
+#   ITEMS <n>
+#   <nom_sans_espaces> <poids_kg> <valeur_tactique>
+
+ITEMS 8
+Bandes_a_pointes         12  85
+Barriere_portable        20  70
+Drone_tactique            5  90
+Brouilleur_de_signal     10  60
+Trousse_medicale          3  30
+Lanceur_gaz_lacrymogene   8  50
+Treuil_robuste           15  40
+Scanner_portable          2  25

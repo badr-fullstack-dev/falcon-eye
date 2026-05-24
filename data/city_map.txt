@@ -1,0 +1,52 @@
+# Falcon Eye - carte de la ville (graphe oriente pondere)
+# Format :
+#   NODES <n>
+#   <id> <nom_sans_espaces> <x> <y>
+#   EDGES <m>
+#   <depart> <arrivee> <distance_m> <vitesse_kmh> <trafic_0a1> <bidirectionnel_0ou1>
+#
+# Grille de coordonnees ~0 a 24. Graphe connexe : l'ossature bidirectionnelle
+# relie les 15 carrefours, et 6 rues a sens unique ajoutent des raccourcis.
+
+NODES 15
+0  Place_Republique    12  12
+1  Carrefour_Nord      12  22
+2  Gare_Centrale        6  18
+3  Mairie              12  16
+4  Pont_Vieux          16  14
+5  Marche_Est          20  16
+6  Hopital             18  20
+7  Commissariat         8  14
+8  Place_Bastille      10   8
+9  Parc_Sud            12   4
+10 Universite           4  10
+11 Stade               20   6
+12 Port                22   2
+13 Carrefour_Ouest      4  20
+14 Zone_Industrielle   18   2
+
+EDGES 22
+# --- Ossature a double sens (16 rues bidirectionnelles) ---
+1  3   600  50  0.30  1
+3  0   400  50  0.40  1
+2  3   650  50  0.50  1
+2  7   450  50  0.30  1
+7  0   450  40  0.40  1
+0  4   450  50  0.60  1
+4  5   450  60  0.30  1
+5  6   500  50  0.20  1
+6  1   650  50  0.30  1
+0  8   450  50  0.50  1
+8  9   450  40  0.20  1
+9  14  650  70  0.10  1
+14 12  400  80  0.10  1
+11 12  450  70  0.20  1
+8  10  650  40  0.40  1
+13 2   400  50  0.30  1
+# --- Rues a sens unique (6 raccourcis orientes) ---
+5  0   800  60  0.30  0
+11 14  500  70  0.20  0
+12 9   950  80  0.10  0
+6  3   750  50  0.30  0
+10 13 1000  50  0.20  0
+4  6   650  50  0.40  0
